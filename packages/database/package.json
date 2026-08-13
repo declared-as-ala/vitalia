@@ -9,7 +9,7 @@
     "db:push": "prisma db push",
     "db:seed": "ts-node prisma/seed.ts",
     "db:studio": "prisma studio",
-    "build": "prisma generate"
+    "build": "node init && prisma generate"
   },
   "dependencies": {
     "@prisma/client": "^5.14.0",

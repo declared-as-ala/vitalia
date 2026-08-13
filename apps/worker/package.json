@@ -3,9 +3,9 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "ts-node src/main.ts",
-    "build": "tsc",
-    "start": "node dist/main",
+    "dev": "node init && ts-node src/main.ts",
+    "build": "node init && tsc",
+    "start": "node init && node dist/main",
     "test": "jest"
   },
   "dependencies": {
